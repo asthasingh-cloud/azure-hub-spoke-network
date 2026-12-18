@@ -55,3 +55,11 @@ graph LR
 
 ## ℹ️ Status
 Built hands-on in the Azure portal using a free trial subscription.
+
+----
+
+## 🚀 Automation (Azure CLI)
+```bash
+chmod +x deploy.sh
+./deploy.sh
+```
